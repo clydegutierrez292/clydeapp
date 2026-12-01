@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A162B"
+    android:fillViewport="true"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Report Lost Item"
+            android:textColor="@android:color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="Provide details about the item you lost"
+            android:textColor="#90A4AE"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etItemName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_search_pill"
+            android:hint="Item Name (e.g., Wallet, Keys)"
+            android:inputType="text"
+            android:paddingHorizontal="16dp"
+            android:textColor="#0A162B"
+            android:textColorHint="#90A4AE"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etCategory"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_search_pill"
+            android:hint="Category (e.g., Electronics, Personal)"
+            android:inputType="text"
+            android:paddingHorizontal="16dp"
+            android:textColor="#0A162B"
+            android:textColorHint="#90A4AE"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_search_pill"
+            android:hint="Location Lost"
+            android:inputType="text"
+            android:paddingHorizontal="16dp"
+            android:textColor="#0A162B"
+            android:textColorHint="#90A4AE"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_search_pill"
+            android:hint="Date Lost"
+            android:inputType="text"
+            android:paddingHorizontal="16dp"
+            android:textColor="#0A162B"
+            android:textColorHint="#90A4AE"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bg_status_card"
+            android:gravity="top|start"
+            android:hint="Detailed description..."
+            android:inputType="textMultiLine"
+            android:padding="16dp"
+            android:textColor="#0A162B"
+            android:textColorHint="#7A869A"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnSubmitReport"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#1565C0"
+            android:text="Submit Lost Item Report"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
